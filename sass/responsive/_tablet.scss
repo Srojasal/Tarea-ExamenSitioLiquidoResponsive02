@@ -1,0 +1,29 @@
+@media (max-width: $breakpoint-tablet) {
+
+  .main-container {
+    padding: 0 30px;
+  }
+
+  h1 {
+    font-size: 28px;
+    margin-top: 30px;
+  }
+
+  .navbar a {
+    font-size: 14px;
+  }
+
+  .card {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .img-product1 {
+    width: 100px;
+  }
+
+  .img-product2 {
+    width: 160px;
+  }
+}
